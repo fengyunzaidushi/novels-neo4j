@@ -1,0 +1,154 @@
+{
+	"blog": {
+		"description": "阅读我们公司的最新资讯",
+		"title": "我们的博客",
+		"back": "返回博客"
+	},
+	"changelog": {
+		"description": "随时了解我们产品的最新变化。",
+		"title": "更新日志"
+	},
+	"contact": {
+		"description": "我们随时为您提供帮助。请使用下方表单与我们联系。",
+		"form": {
+			"email": "邮箱",
+			"message": "消息内容",
+			"name": "姓名",
+			"notifications": {
+				"error": "非常抱歉，您的消息发送失败。请稍后重试。",
+				"success": "您的消息已成功发送。我们将尽快回复您。"
+			},
+			"submit": "发送消息"
+		},
+		"title": "联系我们"
+	},
+	"documentation": {
+		"title": "文档"
+	},
+	"faq": {
+		"description": "您有任何问题吗？我们为您解答。",
+		"title": "常见问题",
+		"items": {
+			"refundPolicy": {
+				"question": "退款政策是什么？",
+				"answer": "如果您对我们的产品不满意，我们提供 30 天退款保证。"
+			},
+			"cancelSubscription": {
+				"question": "如何取消订阅？",
+				"answer": "您可以通过访问账单页面取消订阅。"
+			},
+			"changePlan": {
+				"question": "我可以更改套餐吗？",
+				"answer": "是的，您可以随时通过账单页面更改套餐。"
+			},
+			"freeTrial": {
+				"question": "是否提供免费试用？",
+				"answer": "是的，我们提供 14 天免费试用。"
+			}
+		}
+	},
+	"home": {
+		"hero": {
+			"new": "新功能：",
+			"featureBadge": "您的 SaaS 的惊艳功能",
+			"title": "基于 Next.js 构建的革命性 SaaS",
+			"subtitle": "这是一个基于 supastarter 构建的演示应用。它将为您节省大量构建下一个 SaaS 产品的时间和精力。",
+			"getStarted": "立即开始",
+			"documentation": "查看文档",
+			"imageAlt": "我们的应用",
+			"builtWith": "使用这些优秀工具构建"
+		},
+		"features": {
+			"badge": "强大功能",
+			"title": "客户喜爱的功能",
+			"description": "在此您可以展示您的 SaaS 提供的所有功能，以及这些功能如何让您的客户受益。",
+			"feature1": {
+				"title": "功能一",
+				"subtitle": "用我们出色的 SaaS 做更多事情。",
+				"description": "这是一个出色的功能。以下是一些理由。此处为示例文字。",
+				"benefit1": {
+					"title": "优势一",
+					"description": "这是一个很棒的优势。以下是一些理由。此处为示例文字。"
+				},
+				"benefit2": {
+					"title": "优势二",
+					"description": "这是一个很棒的优势。以下是一些理由。此处为示例文字。"
+				},
+				"benefit3": {
+					"title": "优势三",
+					"description": "这是一个很棒的优势。以下是一些理由。此处为示例文字。"
+				}
+			},
+			"feature2": {
+				"title": "功能二",
+				"subtitle": "您的 SaaS 还能做到这些。",
+				"description": "另一个功能的示例文字。",
+				"benefit1": {
+					"title": "优势一",
+					"description": "这是一个很棒的优势。以下是一些理由。此处为示例文字。"
+				},
+				"benefit2": {
+					"title": "优势二",
+					"description": "这是一个很棒的优势。以下是一些理由。此处为示例文字。"
+				},
+				"benefit3": {
+					"title": "优势三",
+					"description": "这是一个很棒的优势。以下是一些理由。此处为示例文字。"
+				}
+			}
+		}
+	},
+	"newsletter": {
+		"email": "邮箱",
+		"hints": {
+			"error": {
+				"message": "订阅失败，请稍后重试。"
+			},
+			"success": {
+				"message": "感谢您订阅我们的新闻通讯，我们将及时为您推送最新资讯。",
+				"title": "订阅成功"
+			}
+		},
+		"submit": "立即订阅",
+		"subtitle": "抢先获得产品访问权限。",
+		"title": "获取早期访问权限"
+	},
+	"notFound": {
+		"code": "404",
+		"title": "页面不存在",
+		"goToDashboard": "前往控制台",
+		"goToHomepage": "返回首页"
+	},
+	"common": {
+		"footer": {
+			"blog": "博客",
+			"features": "功能",
+			"pricing": "定价",
+			"privacyPolicy": "隐私政策",
+			"termsAndConditions": "服务条款",
+			"builtWith": "基于 supastarter 构建"
+		},
+		"menu": {
+			"blog": "博客",
+			"changelog": "更新日志",
+			"contact": "联系我们",
+			"dashboard": "控制台",
+			"docs": "文档",
+			"faq": "常见问题",
+			"login": "登录",
+			"pricing": "定价"
+		},
+		"aria": {
+			"menu": "菜单",
+			"language": "语言"
+		},
+		"tableOfContents": {
+			"title": "本页目录"
+		},
+		"colorMode": {
+			"system": "跟随系统",
+			"light": "浅色",
+			"dark": "深色"
+		}
+	}
+}

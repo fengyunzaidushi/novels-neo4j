@@ -1,0 +1,33 @@
+{
+	"common": {
+		"openLinkInBrowser": "如果您想在其他浏览器中打开链接，请复制并粘贴以下链接：",
+		"otp": "一次性密码",
+		"useLink": "或使用以下链接："
+	},
+	"emailVerification": {
+		"body": "您好，\n请点击下方链接验证您的新邮箱地址。",
+		"confirmEmail": "验证邮箱",
+		"subject": "请验证您的邮箱"
+	},
+	"forgotPassword": {
+		"body": "您好，\n您申请了密码重置。\n\n请点击下方按钮重置您的密码。",
+		"resetPassword": "重置密码",
+		"subject": "重置您的密码"
+	},
+	"magicLink": {
+		"body": "您好，\n您申请了登录链接。\n\n请点击下方链接完成登录。",
+		"login": "立即登录",
+		"subject": "登录链接"
+	},
+	"newUser": {
+		"body": "您好，\n感谢您的注册！\n\n请点击下方链接确认您的邮箱地址以开始使用。",
+		"confirmEmail": "确认邮箱",
+		"subject": "请确认您的邮箱"
+	},
+	"organizationInvitation": {
+		"body": "您已被邀请加入组织 {organizationName}。请点击下方按钮或将链接粘贴到浏览器中接受邀请并加入该组织。",
+		"headline": "加入组织 {organizationName}",
+		"join": "加入组织",
+		"subject": "您已被邀请加入一个组织"
+	}
+}

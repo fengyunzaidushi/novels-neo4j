@@ -1,0 +1,61 @@
+{
+	"pricing": {
+		"choosePlan": "选择套餐",
+		"contactSales": "联系销售",
+		"description": "选择最适合您的套餐。",
+		"getStarted": "立即开始",
+		"month": "{count, plural, one {个月} other {{count} 个月}}",
+		"monthly": "按月",
+		"products": {
+			"basic": {
+				"description": "适合小型团队。",
+				"features": {
+					"anotherFeature": "更多精彩功能",
+					"limitedSupport": "有限支持"
+				},
+				"title": "基础版"
+			},
+			"enterprise": {
+				"description": "根据您的需求定制方案",
+				"features": {
+					"enterpriseSupport": "企业级支持",
+					"unlimitedProjects": "无限项目"
+				},
+				"title": "企业版"
+			},
+			"free": {
+				"description": "免费开始",
+				"features": {
+					"anotherFeature": "更多精彩功能",
+					"limitedSupport": "有限支持"
+				},
+				"title": "免费版"
+			},
+			"lifetime": {
+				"description": "一次购买，永久使用。",
+				"features": {
+					"extendSupport": "延长支持",
+					"noRecurringCosts": "无需持续付费"
+				},
+				"title": "终身版"
+			},
+			"pro": {
+				"description": "最适合团队使用",
+				"features": {
+					"anotherFeature": "更多精彩功能",
+					"fiveMembers": "最多 5 名成员",
+					"fullSupport": "完整支持"
+				},
+				"title": "专业版"
+			}
+		},
+		"purchase": "立即购买",
+		"recommended": "推荐",
+		"subscribe": "订阅",
+		"title": "套餐定价",
+		"trialPeriod": "{days} 天免费试用",
+		"year": "{count, plural, one {年} other {{count} 年}}",
+		"yearly": "按年",
+		"perSeat": "席位"
+	}
+}
