@@ -6,7 +6,7 @@
 		"@repo/logs": "workspace:*",
 		"@repo/ui": "workspace:*",
 		"next-intl": "catalog:",
-		"nodemailer": "^8.0.1",
+		"nodemailer": "^8.0.2",
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"react-email": "^5.2.9",
