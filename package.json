@@ -20,7 +20,7 @@
 		"@repo/tsconfig": "workspace:*",
 		"@types/node": "catalog:",
 		"dotenv-cli": "catalog:",
-		"turbo": "^2.8.14",
+		"turbo": "^2.9.6",
 		"typescript": "catalog:"
 	},
 	"pnpm": {
